@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/pearltrees/Documents/infra/main/**)",
+      "Bash(nu /Users/pearltrees/.claude/skills/repo-audit/audit.nu landscape)",
+      "Bash(nu /Users/pearltrees/.claude/skills/repo-audit/audit.nu investigate temporal-coupling)",
+      "Bash(nu -c 'source audit.nu')",
+      "Bash(nu:*)"
+    ]
+  }
+}
